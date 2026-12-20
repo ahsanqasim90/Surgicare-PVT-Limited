@@ -1,10 +1,13 @@
 export const companyDetails={
   name:'Surgicare',
   established:'2016',
-  address:'Flat No. 1, 4th Floor, Kursheed Plaza, Ichhra, Lahore',
-  phones:['+92 333 4046873','+92 324 4378226'],
-  email:'muhammadqasimeid@gmail.com',
-  ntn:'6054812-8'
+  tagline:'Empowering Healthcare Through Quality.',
+  address:'House # 02, Street # 09, Amir Town, Harbanspura, Lahore',
+  phones:['+92 349 6937866'],
+  email:'surgicare04@gmail.com',
+  website:'https://surgicarepk.vercel.app',
+  ntn:'6054812-8',
+  strn:'3277876347011'
 };
 
 export const phoneHref=value=>`tel:${value.replace(/[^+\d]/g,'')}`;
