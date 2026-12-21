@@ -107,3 +107,29 @@ body{background:var(--paper)}
 @media(max-width:900px){.admin-sidebar .brand-dark{width:60px;padding:4px}.admin-sidebar .brand-logo-lockup{width:52px;height:38px}}
 @media(max-width:720px){.brand-logo-lockup{width:172px;height:54px}.brand-dark .brand-logo-lockup{width:170px}.document-letterhead{align-items:flex-start}.document-letterhead>img{width:230px;height:80px}.document-letterhead-meta{gap:3px}.document-letterhead-meta b{font-size:10px}.document-company-footer{grid-template-columns:1fr}.document-company-footer span,.document-company-footer span:nth-child(2),.document-company-footer span:last-child{text-align:left}.print-authorization{gap:10px}.company-stamp{width:82px;height:82px}}
 @media print{.document-letterhead,.print-authorization,.document-company-footer{break-inside:avoid}.brand-dark{box-shadow:none}.document-letterhead{padding-top:0}.authorized-signature,.company-stamp{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Reliable A4 output for quotations, invoices and delivery challans */
+@page{size:A4 portrait;margin:10mm 11mm 12mm}
+@media print{
+  html,body{width:210mm;margin:0!important;padding:0!important;background:#fff!important}
+  .print-shell{width:auto;min-height:0;margin:0;padding:0;background:#fff}
+  .quotation-paper{width:auto;min-height:0;margin:0;padding:0;box-shadow:none;font-size:10pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .document-letterhead{gap:8mm;padding-bottom:3mm;border-bottom-width:1mm}
+  .document-letterhead:after{bottom:-1.8mm;height:.6mm}
+  .document-letterhead>img{width:69mm;height:23mm}
+  .document-letterhead-meta{gap:1mm}
+  .document-letterhead-meta b{font-size:8pt}.document-letterhead-meta span{font-size:6.8pt}
+  .quotation-heading{gap:12mm;margin-top:6mm}.quotation-heading div{gap:1mm}.quotation-heading p{line-height:1.35}
+  .quotation-title{margin:8mm 0 5mm}.quotation-title h1{margin:2mm 0;font-size:18pt}.quotation-title p{margin:0;font-size:9pt}.quotation-title>span{font-size:8pt}
+  .quotation-paper>p{margin:2.5mm 0;line-height:1.45}
+  .quotation-print-table{width:100%;margin:5mm 0 4mm;break-inside:auto;page-break-inside:auto;border-collapse:collapse}
+  .quotation-print-table thead{display:table-header-group}.quotation-print-table tfoot{display:table-footer-group}
+  .quotation-print-table tr{break-inside:avoid;page-break-inside:avoid}.quotation-print-table th,.quotation-print-table td{padding:2mm 1.5mm;font-size:7.4pt;line-height:1.25}
+  .invoice-print-table th,.invoice-print-table td{padding:1.7mm 1.1mm;font-size:6.5pt}
+  .print-total-box{width:82mm;break-inside:avoid}.print-total-box span,.print-total-box strong{padding:1.8mm 2.4mm;font-size:8pt}.print-total-box strong{font-size:9pt}
+  .print-terms{margin-top:5mm;gap:2mm;break-inside:avoid}.print-terms p{margin:1mm 0;font-size:8pt;line-height:1.35}
+  .print-authorization{gap:5mm;margin-top:7mm;break-inside:avoid}.authorization-copy{min-width:56mm}.authorization-copy>span{font-size:7.5pt}.authorized-signature{width:51mm;height:17mm}.authorization-copy b{font-size:8pt}.authorization-copy small{font-size:6.5pt}.company-stamp{width:25mm;height:25mm}
+  .document-company-footer{grid-template-columns:1.5fr 1fr auto;gap:3mm;margin-top:6mm;padding-top:2.5mm;break-inside:avoid}.document-company-footer span{font-size:6.2pt}
+  .tax-identity-grid{margin:4mm 0}.tax-identity-grid>div{padding:2.5mm 3mm}.tax-identity-grid span{font-size:6.5pt}.tax-identity-grid b{font-size:7pt}
+  .delivery-acknowledgement{gap:14mm;margin-top:12mm;break-inside:avoid}
+}
