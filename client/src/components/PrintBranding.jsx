@@ -23,14 +23,19 @@ function ProtectedBrandAsset({asset,className,alt}){
 }
 
 export function PrintLetterhead(){
-  return <header className="document-letterhead">
-    <img src="/images/brand/surgicare-letterhead-logo.png" alt="Surgicare"/>
-    <div className="document-letterhead-meta">
-      <b>Medical &amp; Surgical Supplies</b>
-      <span>NTN {companyDetails.ntn}</span>
-      <span>GST / STRN {companyDetails.strn}</span>
+  return <>
+    <div className="document-watermark" aria-hidden="true">
+      <img src="/images/brand/surgicare-letterhead-logo.png" alt=""/>
     </div>
-  </header>;
+    <header className="document-letterhead">
+      <img src="/images/brand/surgicare-letterhead-logo.png" alt="Surgicare"/>
+      <div className="document-letterhead-meta">
+        <b>Medical &amp; Surgical Supplies</b>
+        <span>NTN {companyDetails.ntn}</span>
+        <span>GST / STRN {companyDetails.strn}</span>
+      </div>
+    </header>
+  </>;
 }
 
 export function PrintAuthorization({label='Authorized by Surgicare'}){
